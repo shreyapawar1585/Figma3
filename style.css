@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    scroll-behavior: smooth;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.page1 {
+    position:relative;
+    height: 100vh;
+    width: 100%;
+    background: transparent;
+    z-index: 1;
+}
+
+#navbar {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+}
+
+#logo {
+    align-self: center;
+    padding-left: 190px;
+    padding-top: 10px;
+}
+
+#nav {
+    display: flex;
+    align-self: center;
+    gap: 20px;
+    padding-top: 10px;
+    color: #737373;
+    padding-left: 50px;
+    ;
+}
+
+#login {
+    align-self: center;
+    padding-top: 10px;
+    color: #96BB7C;
+    padding-left: 300px;
+}
+
+#button1 {
+    background-color: #96BB7C;
+    height: 5vh;
+    width: 9vw;
+    border-radius: 5px;
+    align-self: center;
+    padding-top: 10px;
+    padding-left: 20px;
+    margin-left: 70px;
+    display: flex;
+    gap: 15px;
+    color: white;
+}
+#button1:hover{
+    background-color: #737373;
+}
+
+#arrow {
+    height: 15px;
+    width: 22px;
+    padding-top: 6px;
+}
+
+#box1 {
+    border-bottom-right-radius: 25px;
+    height: 170px;
+    width:9vw;
+    background-color: #EFF8ED;
+    position: absolute;
+}
+
+#box2 {
+    position: absolute;
+    border-bottom-left-radius: 25px;
+    height: 620px;
+    width:43vw;
+    display:flex;
+    background-color: #EFF8ED;
+    justify-self: flex-end;
+    z-index: -1;
+}
+
+.main-content {
+    height: 60vh;
+    width: 50vw;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 150px;
+}
+
+#content1 {
+    text-align: center;
+}
+
+#content2 {
+    gap: 10px;
+    display: flex;
+    align-content: center;
+    width: 370px;
+    height: 50px;
+}
+
+#button2 {
+    padding-top: 10px;
+    background-color: #96BB7C;
+    height: 6vh;
+    width: 11vw;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    word-spacing: 2px;
+}
+#button2:hover{
+    background-color: #737373;
+}
+
+#button3 {
+    padding-top: 10px;
+    border: 2px solid #96BB7C;
+    height: 5.5vh;
+    width: 11vw;
+    border-radius: 5px;
+    color: #96BB7C;
+    text-decoration: none;
+    word-spacing: 2px;
+    text-align: center;
+}
+#button3:hover{
+    background-color: #96BB7C;
+    color: #EFF8ED;
+}
+.page2{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+#info1{
+    padding-left: 130px;
+    padding-top: 130px;
+}
+#packeges{
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+#pack1{
+    height: 280px;
+    width: 230px;
+    padding-left: 14px;
+    box-shadow: 0px 0px 15px 0px gray;
+}
+#pack2{
+    height: 280px;
+    width: 230;
+    background-color: #96BB7C;
+    padding-left: 14px;
+    box-shadow: 0px 0px 15px 0px gray;
+}
+.page4{
+    padding-top: 150px;
+    display: flex;
+    justify-content: space-evenly;
+}
+#info2{
+    padding-top: 100px;
+}
+#button4 {
+    padding-top: 10px;
+    border: 2px solid #96BB7C;
+    height: 5vh;
+    width: 10vw;
+    border-radius: 25px;
+    color: #96BB7C;
+    text-decoration: none;
+    word-spacing: 2px;
+    text-align: center;
+}
+#button4:hover{
+    background-color:#96BB7C;
+    color: #EFF8ED;
+}
+#packeges2{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 100px;
+}
+#packs{
+    padding-bottom: 100px;
+}
+.page5{
+    background-color:#EFF8ED;
+}
+#button5 {
+    padding-top: 10px;
+    background-color: #96BB7C;
+    height: 5vh;
+    width: 11vw;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    word-spacing: 2px;
+}
+#button5:hover{
+    background-color: #737373;
+}
+#free{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 150px;
+}
+#free1{
+    box-shadow: 0px 0px 15px 0px gray;
+    width: 300px;
+    height: 800px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+#newimg{
+    margin-left:240px;
+    margin-top: -150px;
+}
+#profiles{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 150px; 
+    padding-bottom: 100px;
+}
+#profile1{
+    align-self: center;
+    justify-items: center;
+    text-align: center;
+}
+.page7{
+    display:flex;
+    flex-direction: column;
+    margin-top: 200px;
+    margin-bottom: 200px;;
+}
+#info3{
+    text-align: center;
+}
+#email{
+    height:60px;
+    width:680px;
+    padding:100px;
+    align-self: center;
+}
+.page8{
+    display: flex;
+    justify-content: space-evenly;
+}
+#end{
+    width:250px;
+    padding-bottom: 100px;;
+}
+#endlogo1{
+    align-self: center;
+    padding-right: 20px;
+}
+#endrow{
+    height:25px;
+    display: flex;
+    justify-self: center;
+    padding-bottom:100px;
+    margin-top: 100px;
+}
